@@ -1,0 +1,10 @@
+# Ignores
+logs/
+train_v2.py
+train_mod.py
+train_KD.py
+train_exit.txt
+checkpoints/
+data_synth/
+
+
