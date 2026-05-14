@@ -42,6 +42,9 @@ python test.py
 ### Paper Title
 Enhancing Breast Cancer Diagnosis Using Lightweight Deep Learning Models
 
+### DOI
+https://doi.org/10.1109/ICAIC67076.2026.11395837
+
 ### Main Scripts
 - `train.py`
 - `train_k-fold.py`
@@ -55,6 +58,24 @@ Enhancing Breast Cancer Diagnosis Using Lightweight Deep Learning Models
 
 Dataset download links are provided in:
 - `data/List of Datasets.odt`
+
+### Results Documents
+Paper 1 experimental results are documented in three Word documents located in the `results/` folder:
+
+1. **BREAST CANCER EXPERIMENT USING STANDALONE MODELS.docx**
+   - Results using BreakHis and IDC datasets
+   - Standalone model performance: EfficientNet-b0, BCDNet, MobileNetV3_small, ShuffleNet
+   - Training times and accuracy metrics for each model
+
+2. **BREAST CANCER EXPERIMENT WITH NEW MRI DATASET.docx**
+   - Results from experiments with the Breast Tumor MRI dataset
+   - Standalone model evaluation on MRI data
+   - Performance metrics including validation accuracy, F1-score, precision, recall, and specificity
+
+3. **Experiment with K-fold using all datasets included.docx**
+   - K-fold cross-validation results across all three datasets (IDC, BreakHis, and MRI)
+   - Detailed performance metrics for each model and dataset combination
+   - Training times and performance statistics for all folds
 
 ## Paper 2 Workflow
 ### Paper Title
