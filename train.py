@@ -15,7 +15,7 @@ from torchvision.models import mobilenet_v2 # Import MobileNetV2
 from torchvision.models import mobilenet_v3_large, mobilenet_v3_small
 from efficientnet_pytorch import EfficientNet  # Import EfficientNet
 from torchvision.models import shufflenet_v2_x1_0, ShuffleNet_V2_X1_0_Weights
-from models.efficientNet import EfficientNetB0  # Import the custom EfficientNetB0 model
+#from models.efficientNet import EfficientNetB0  # Import the custom EfficientNetB0 model
 from models.MobileNet_v3_small import MobileNetV3Small  # Import MobileNetV3Small
 #from models.MobileNet_v3_trim import MobileNetV3Small  # Import the trimmed MobileNetV3Small
 #from models.MobileNet_v3_DeepLab import MobileNet_V3_Small
@@ -284,7 +284,7 @@ def main(epochs, batch_size, optimizer_type, lr, scheduler_type, model_type, tar
             if val_accuracy > best_acc:
                 best_acc = val_accuracy
                 torch.save({"state_dict": net.state_dict(),
-                            "dataset": "IDC_data",
+                            "dataset": "mammogram_dataset",
                             "model_type": model_type,
                             "num_classes": 2,
                 }, os.path.join('./checkpoints', f'{model_type}.pth'))
