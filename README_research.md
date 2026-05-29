@@ -100,7 +100,21 @@ Status: Unpublished.
 - Student model:
   - `Custom_studentNN`
 
+### Results Documents
+Paper 2 Hybrid (feature-based + logit based) knowledge distillation results are documented in three PDF files located in the `results/` folder:
+
+1. **BREAST CANCER EXPERIMENT WITH FEATURES BASED KNOWLEDGE DISTILLATION ON MAMMOGRAM DATASET.pdf**
+   - Hybrid (feature-based + logit based) knowledge distillation results on the mammogram dataset.
+
+2. **BREAST CANCER EXPERIMENT WITH FEATURES_BASED KNOWLEDGE DISTILLATION WITH HISTOPATHOLOGY DATASET (IDC dataset).pdf**
+   - Hybrid (feature-based + logit based) knowledge distillation results on the histopathology (IDC) dataset.
+
+3. **BREAST CANCER EXPERIMENT WITH FEATURES BASED KNOWLEDGE DISTILLATION ON MRI DATASET.pdf**
+   - Hybrid (feature-based + logit based) knowledge distillation results on the MRI dataset.
+
 ## Quick Notes
 - The same script names may appear in both paper workflows, but usage intent differs by experiment.
 - Check script-level configuration before running training or evaluation.
+- Checkpoint naming matters: several training scripts save model weights to the checkpoints folder. When you run experiments on different datasets, rename checkpoint files to include the dataset name (for example, efficientnet_idc.pth, efficientnet_breakhis.pth, efficientnet_mri.pth) so files are not overwritten and can be loaded correctly later.
+- Update save and load paths consistently in scripts that write or read checkpoints, especially train.py, train_k-fold.py, train_features_based_KD.py, test.py, and test_k-fold.py.
 - Keep the original [README.md](README.md) as the primary upstream documentation for baseline setup and usage.
