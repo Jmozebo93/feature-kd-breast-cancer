@@ -9,7 +9,7 @@ We acknowledge and credit the original repository authors for creating the first
 This README summarizes how this repository is organized for two related research works:
 
 1. "Enhancing Breast Cancer Diagnosis Using Lightweight Deep Learning Models"
-2. "Efficient and Deployable Deep Learning Model for Breast Cancer Detection via Features-based Knowledge Distillation" (unpublished at the time of writing)
+2. "Efficient and Deployable Deep Learning Model for Breast Cancer Detection via Hybrid Knowledge Distillation" (unpublished at the time of writing)
 
 ## Setup
 Install required libraries and packages with pip:
@@ -79,7 +79,7 @@ Paper 1 experimental results are documented in three Word documents located in t
 
 ## Paper 2 Workflow
 ### Paper Title
-Efficient and Deployable Deep Learning Model for Breast Cancer Detection via Features-based Knowledge Distillation
+Efficient and Deployable Deep Learning Model for Breast Cancer Detection via Hybrid Knowledge Distillation
 
 Status: Unpublished.
 
@@ -91,7 +91,7 @@ Status: Unpublished.
 ### Script Roles In Paper 2 Context
 - `train.py`: trains teacher models and can also be used in training workflow related to the distilled student setup.
 - `test.py`: evaluates teacher models and the distilled student.
-- `train_features_based_KD.py`: performs features-based knowledge distillation from teacher models to the student model.
+- `train_features_based_KD.py`: performs hybrid knowledge distillation combining feature-based and logit-based distillation from teacher models to the student model.
 
 ### Knowledge Distillation Setup
 - Teacher models:
