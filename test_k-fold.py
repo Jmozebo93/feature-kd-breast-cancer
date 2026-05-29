@@ -98,7 +98,7 @@ def test(batch_size, model_type):
 
     # Create the test_set
     dataset = BCDDataset('./data', transformation)
-    test_set = data_loader.split(dataset)
+    _, _, test_set = data_loader.split(dataset)
 
     # Create the TestLoader
     test_loader = TestLoader(test_set, batch_size=batch_size, shuffle=True)
