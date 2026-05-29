@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 from models import BCDNet
 from efficientnet_pytorch import EfficientNet  # Import EfficientNet
 from torchvision.models import shufflenet_v2_x1_0, ShuffleNet_V2_X1_0_Weights
-from models.efficientNet import EfficientNetB0  # Import the custom EfficientNetB0 model
+#from models.efficientNet import EfficientNetB0  # Import the custom EfficientNetB0 model
 from models.MobileNet_v3_small import MobileNetV3Small  # Import MobileNetV3Small
 from tqdm import tqdm
 from modules.optimizer import Adam, SGD
