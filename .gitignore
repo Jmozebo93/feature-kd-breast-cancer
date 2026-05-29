@@ -4,13 +4,12 @@ train_v2.py
 train_mod.py
 train_KD.py
 train_exit.txt
-checkpoints/
 data_synth/
 efficientNet_Scratch.py
 efficientNet.py
 models/__pycache__/
 modules/__pycache__/
 torch/
-utils/
+
 
 
