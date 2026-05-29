@@ -13,3 +13,5 @@ torch/
 
 
 
+
+checkpoints/ViT.pth
