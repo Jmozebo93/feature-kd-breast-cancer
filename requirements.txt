@@ -45,3 +45,7 @@ wheel==0.40.0
 zipp==3.20.0
 pillow==12.1.0
 scikit-learn==1.4.0
+thop==0.1.1.post2209072238
+fvcore==0.1.5.post20221221
+ptflops==0.7.5
+efficientnet-pytorch==0.7.1
