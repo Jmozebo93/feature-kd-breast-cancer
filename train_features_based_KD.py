@@ -223,12 +223,12 @@ def main(epochs: int = 55,
 	device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 
 	# Checkpoint paths
-	dataset_name = "BreaKHis_v1_data"
+	dataset_name = "mammogram_dataset"
 	ckpt_path = "./checkpoints/efficientnet.pth"  # Teacher checkpoint path
 
 	# Data
 	dataset = BCDDataset('./data', data_loader.transformation)
-	train_set, val_set = data_loader.split(dataset)
+	train_set, val_set, _ = data_loader.split(dataset)
 	train_loader = TrainLoader(train_set, batch_size=batch_size, shuffle=True, num_workers=num_workers, pin_memory=True)
 	val_loader = ValLoader(val_set, batch_size=batch_size, shuffle=False, num_workers=num_workers, pin_memory=True)
 	
