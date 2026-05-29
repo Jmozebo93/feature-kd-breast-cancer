@@ -1,3 +1,4 @@
+import os
 import numpy as np
 from sklearn.metrics import classification_report
 import torch
@@ -93,7 +94,7 @@ def test(batch_size, model_type):
 
     # Create the test_set
     dataset = BCDDataset('./data', transformation)
-    test_set = data_loader.split(dataset)
+    _, _, test_set = data_loader.split(dataset)
 
     # Create the TestLoader
     test_loader = TestLoader(test_set, batch_size=batch_size, shuffle=True)
@@ -142,9 +143,9 @@ def test(batch_size, model_type):
 
 if __name__ == '__main__':
     #test(batch_size=256, model_type='BCDNet')
-    #test(batch_size=256, model_type='custom_student_features_kd')
+    test(batch_size=256, model_type='custom_student_features_kd')
     #test(batch_size=256, model_type='efficientnet')
-    test(batch_size=256, model_type='mobilenet_v3_small')
+    #test(batch_size=256, model_type='mobilenet_v3_small')
     #test(batch_size=256, model_type='shufflenet')
     
    
